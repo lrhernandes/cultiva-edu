@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CultivaEdu - Cursos de Idiomas para Crianças</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header e Navegação -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>🌱 CultivaEdu</h1>
+                <p class="tagline">Cultivando o futuro através dos idiomas</p>
+            </div>
+            <nav class="nav">
+                <a href="#home" class="nav-link">Início</a>
+                <a href="#cursos" class="nav-link">Cursos</a>
+                <a href="#niveis" class="nav-link">Níveis e Turmas</a>
+                <a href="#sobre" class="nav-link">Sobre Nós</a>
+                <a href="#faq" class="nav-link">FAQ</a>
+                <a href="#contato" class="nav-link">Contato</a>
+                <a href="#acesso" class="btn-acesso">Acesso do Aluno</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h2>Aprender idiomas é cultivar possibilidades</h2>
+                <p>Cursos online de Inglês, Espanhol e Libras para crianças de 3 a 14 anos</p>
+                <div class="hero-buttons">
+                    <a href="#matricula" class="btn btn-primary">Fazer Matrícula</a>
+                    <a href="#niveis" class="btn btn-secondary">Conhecer os Níveis</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cursos -->
+    <section id="cursos" class="cursos">
+        <div class="container">
+            <h2 class="section-title">Nossos Cursos</h2>
+            <p class="section-subtitle">Escolha o idioma ideal para o desenvolvimento do seu filho</p>
+            
+            <div class="cursos-grid">
+                <!-- Inglês -->
+                <div class="curso-card">
+                    <div class="curso-icon">🇬🇧</div>
+                    <h3>Inglês</h3>
+                    <p>Estimula a curiosidade, a escuta e a fala desde cedo, por meio de músicas, jogos e atividades visuais. A criança aprende naturalmente, divertindo-se e comunicando-se em inglês em situações reais do dia a dia.</p>
+                    
+                    <div class="curso-details">
+                        <h4>Duração do curso:</h4>
+                        <p>Dois anos por nível (quatro semestres). Aulas curtas, dinâmicas e 100% online.</p>
+                        
+                        <h4>O que o aluno vai aprender:</h4>
+                        <ul>
+                            <li><strong>Nível 1 (3-6 anos):</strong> Cores, números, saudações, objetos do dia a dia e expressões simples.</li>
+                            <li><strong>Nível 2 (7-10 anos):</strong> Frases básicas, temas do cotidiano, escola, família, comidas, emoções e lugares.</li>
+                            <li><strong>Nível 3 (11-14 anos):</strong> Leitura, gramática prática e conversação. Fluência básica em inglês.</li>
+                        </ul>
+                        
+                        <h4>Mensalidades:</h4>
+                        <p>Planos a partir de R$ [valor], com opções mensais ou semestrais. Inclui acesso total à plataforma, suporte pedagógico e certificado digital. Descontos especiais para irmãos.</p>
+                    </div>
+                    <a href="#matricula" class="btn-curso">Quero me matricular</a>
+                </div>
+
+                <!-- Espanhol -->
+                <div class="curso-card">
+                    <div class="curso-icon">🇪🇸</div>
+                    <h3>Espanhol</h3>
+                    <p>Estimula a curiosidade, a escuta e a fala desde cedo, por meio de músicas, jogos e atividades visuais. A criança aprende naturalmente, divertindo-se e comunicando-se em espanhol em situações reais do dia a dia.</p>
+                    
+                    <div class="curso-details">
+                        <h4>Duração do curso:</h4>
+                        <p>Dois anos por nível (quatro semestres). Aulas curtas, dinâmicas e 100% online.</p>
+                        
+                        <h4>O que o aluno vai aprender:</h4>
+                        <ul>
+                            <li><strong>Nível 1 (3-6 anos):</strong> Cores, números, saudações, objetos do dia a dia e expressões simples.</li>
+                            <li><strong>Nível 2 (7-10 anos):</strong> Frases básicas, temas do cotidiano, escola, família, comidas, emoções e lugares.</li>
+                            <li><strong>Nível 3 (11-14 anos):</strong> Leitura, gramática prática e conversação. Fluência básica em espanhol.</li>
+                        </ul>
+                        
+                        <h4>Mensalidades:</h4>
+                        <p>Planos a partir de R$ [valor], com opções mensais ou semestrais. Inclui acesso total à plataforma, suporte pedagógico e certificado digital. Descontos especiais para irmãos.</p>
+                    </div>
+                    <a href="#matricula" class="btn-curso">Quero me matricular</a>
+                </div>
+
+                <!-- Libras -->
+                <div class="curso-card">
+                    <div class="curso-icon">🤟</div>
+                    <h3>Libras</h3>
+                    <p>Estimula a curiosidade, a observação e a expressão desde cedo por meio de sinais, jogos e atividades visuais. A criança aprende naturalmente, comunicando-se em Libras e descobrindo a cultura da comunidade surda.</p>
+                    
+                    <div class="curso-details">
+                        <h4>Duração do curso:</h4>
+                        <p>Dois anos por nível (quatro semestres). Aulas curtas, dinâmicas e 100% online.</p>
+                        
+                        <h4>O que o aluno vai aprender:</h4>
+                        <ul>
+                            <li><strong>Nível 1 (3-6 anos):</strong> Cores, números, animais, saudações, objetos do dia a dia e brincadeiras sinalizadas.</li>
+                            <li><strong>Nível 2 (7-10 anos):</strong> Frases básicas, temas do cotidiano, escola, família, comidas, emoções e lugares.</li>
+                            <li><strong>Nível 3 (11-14 anos):</strong> Diálogos simples, expressões culturais e fluência básica em Libras.</li>
+                        </ul>
+                        
+                        <h4>Mensalidades:</h4>
+                        <p>Planos a partir de R$ [valor], com opções mensais ou semestrais. Inclui acesso total à plataforma, suporte pedagógico e certificado digital. Descontos especiais para irmãos.</p>
+                    </div>
+                    <a href="#matricula" class="btn-curso">Quero me matricular</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Níveis e Turmas -->
+    <section id="niveis" class="niveis">
+        <div class="container">
+            <h2 class="section-title">Níveis e Turmas</h2>
+            <p class="section-subtitle">Aprendizado adaptado à idade e desenvolvimento de cada criança</p>
+            
+            <div class="niveis-grid">
+                <!-- Nível 1 -->
+                <div class="nivel-card">
+                    <div class="nivel-image">
+                        <img src="assets/sementinha.png" alt="Nível Sementinha">
+                    </div>
+                    <div class="nivel-content">
+                        <h3>Nível 1: Sementinha</h3>
+                        <p class="idade">3 – 6 anos</p>
+                        <p>Indicado para crianças na primeira infância e na fase pré-escolar. As atividades são intuitivas e voltadas ao aprendizado natural por meio de jogos, músicas e brincadeiras educativas.</p>
+                        <ul>
+                            <li>Cores, números, formas e animais</li>
+                            <li>Objetos do cotidiano</li>
+                            <li>Saudações e expressões simples</li>
+                            <li>Estimulação da escuta e repetição espontânea</li>
+                            <li>Desenvolvimento da memória</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Nível 2 -->
+                <div class="nivel-card">
+                    <div class="nivel-image">
+                        <img src="assets/broto.png" alt="Nível Broto">
+                    </div>
+                    <div class="nivel-content">
+                        <h3>Nível 2: Broto</h3>
+                        <p class="idade">7 – 10 anos</p>
+                        <p>Voltado para crianças na segunda infância. Ampliação do vocabulário e desenvolvimento da capacidade de formar frases simples.</p>
+                        <ul>
+                            <li>Números, objetos e alfabeto</li>
+                            <li>Conversações básicas</li>
+                            <li>Temas do cotidiano: escola, família, comidas</li>
+                            <li>Sentimentos e rotina diária</li>
+                            <li>Introdução à leitura e escrita</li>
+                            <li>Compreensão auditiva e pronúncia</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Nível 3 -->
+                <div class="nivel-card">
+                    <div class="nivel-image">
+                        <img src="assets/florescer.png" alt="Nível Florescer">
+                    </div>
+                    <div class="nivel-content">
+                        <h3>Nível 3: Florescer</h3>
+                        <p class="idade">11 – 14 anos</p>
+                        <p>Destinado a pré-adolescentes que já possuem noções básicas da língua. Aulas mais estruturadas e aprofundadas.</p>
+                        <ul>
+                            <li>Leitura, escrita e gramática aplicada</li>
+                            <li>Conversação fluente</li>
+                            <li>Temas culturais, sociais e tecnológicos</li>
+                            <li>Diálogos simulados e debates guiados</li>
+                            <li>Desenvolvimento do pensamento crítico</li>
+                            <li>Fluência e compreensão global</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Prova de Nivelamento -->
+            <div class="nivelamento">
+                <h3>Não sabe qual nível é o ideal?</h3>
+                <p>Faça nossa prova de nivelamento gratuita e descubra o melhor curso para seu filho!</p>
+                <a href="#contato" class="btn btn-primary">Fazer Prova de Nivelamento</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre Nós -->
+    <section id="sobre" class="sobre">
+        <div class="container">
+            <h2 class="section-title">Sobre Nós</h2>
+            
+            <div class="sobre-content">
+                <div class="sobre-text">
+                    <h3>Nosso Compromisso</h3>
+                    <p>Nossos cursos têm como compromisso envolver o aluno no aprendizado e no aperfeiçoamento de uma nova língua de forma adaptada à sua idade. Para isso, seguimos níveis de aprendizagem pré-definidos conforme a faixa etária.</p>
+                    
+                    <h3>Por que aprender desde cedo?</h3>
+                    <p>Aprender uma nova linguagem desde cedo é essencial para o desenvolvimento cognitivo, social e cultural das crianças.</p>
+                    
+                    <h3>Nosso Objetivo</h3>
+                    <p>Promover o aprendizado de forma leve e divertida, por meio de atividades lúdicas, vídeo-aulas interativas e materiais educativos disponíveis para assistir a qualquer momento.</p>
+                    
+                    <h3>Nossa Equipe</h3>
+                    <p>Contamos com professores e tutores sempre prontos para orientar e acompanhar cada etapa do desenvolvimento do aluno.</p>
+                </div>
+                
+                <div class="sobre-features">
+                    <div class="feature-box">
+                        <div class="feature-icon">📚</div>
+                        <h4>Metodologia Adaptada</h4>
+                        <p>Conteúdo pensado para cada faixa etária</p>
+                    </div>
+                    <div class="feature-box">
+                        <div class="feature-icon">🎮</div>
+                        <h4>Aprendizado Lúdico</h4>
+                        <p>Jogos, músicas e atividades interativas</p>
+                    </div>
+                    <div class="feature-box">
+                        <div class="feature-icon">⏰</div>
+                        <h4>100% Online</h4>
+                        <p>Estude no seu ritmo, quando e onde quiser</p>
+                    </div>
+                    <div class="feature-box">
+                        <div class="feature-icon">👨‍🏫</div>
+                        <h4>Suporte Pedagógico</h4>
+                        <p>Tutores sempre disponíveis para ajudar</p>
+                    </div>
+                    <div class="feature-box">
+                        <div class="feature-icon">🏆</div>
+                        <h4>Certificado Digital</h4>
+                        <p>Reconhecimento ao final de cada nível</p>
+                    </div>
+                    <div class="feature-box">
+                        <div class="feature-icon">♿</div>
+                        <h4>Inclusivo</h4>
+                        <p>Adequado para crianças neurodivergentes</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="faq">
+        <div class="container">
+            <h2 class="section-title">Perguntas Frequentes</h2>
+            
+            <div class="faq-list">
+                <div class="faq-item">
+                    <h3>1. Como funciona a metodologia da CultivaEdu?</h3>
+                    <p>Nossa metodologia combina aprendizado lúdico e progressivo, adaptado à faixa etária da criança. As aulas usam jogos, músicas, vídeos e atividades práticas para desenvolver vocabulário, compreensão e fala de forma natural e divertida.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>2. As aulas são ao vivo ou gravadas?</h3>
+                    <p>O curso é composto por videoaulas gravadas que podem ser assistidas a qualquer momento, além de atividades interativas e suporte dos tutores. Isso permite que o aluno estude no seu próprio ritmo, com acompanhamento sempre que necessário.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>3. Precisa de internet o tempo todo para estudar?</h3>
+                    <p>É necessário ter conexão com a internet apenas para acessar as videoaulas e os materiais online. No entanto, parte das atividades pode ser baixada e feita offline, garantindo flexibilidade para estudar onde e quando quiser.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>4. Quanto tempo leva para o aluno começar a falar palavras na nova língua?</h3>
+                    <p>Os resultados variam de acordo com a idade e o contato com o idioma. Geralmente, as crianças começam a reconhecer e usar palavras simples já nas primeiras semanas, especialmente por meio das músicas e jogos educativos.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>5. O curso oferece certificado?</h3>
+                    <p>Sim! Ao concluir cada nível, o aluno recebe um certificado digital de conclusão, reconhecendo seu progresso e dedicação no aprendizado da língua.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>6. O que acontece se o aluno tiver dificuldade em acompanhar as aulas?</h3>
+                    <p>Nossos tutores acompanham o desempenho individual e oferecem apoio personalizado, ajudando cada aluno a aprender no seu ritmo, sem pressão. A prioridade é que a criança se sinta confiante e motivada.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>7. O curso é indicado para crianças neurodivergentes (autistas, TDAH etc)?</h3>
+                    <p>Sim! A CultivaEdu adota uma abordagem inclusiva, com atividades visuais, auditivas e interativas que se adaptam a diferentes formas de aprendizado. O ritmo flexível das aulas também facilita a participação e o engajamento.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>8. Há suporte para os pais ou responsáveis?</h3>
+                    <p>Sim. Os responsáveis têm acesso a relatórios de desempenho e podem entrar em contato com a equipe pedagógica sempre que quiserem acompanhar o progresso da criança.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>9. Precisa saber ler e escrever para começar o curso?</h3>
+                    <p>Não. As atividades dos primeiros níveis são baseadas em imagens, sons e repetições, permitindo que mesmo crianças em fase pré-escolar aprendam por associação e prática.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Matrícula -->
+    <section id="matricula" class="matricula">
+        <div class="container">
+            <h2 class="section-title">Faça sua Matrícula</h2>
+            <p class="section-subtitle">Comece hoje mesmo a cultivar o futuro do seu filho!</p>
+            
+            <div class="matricula-form">
+                <form action="#" method="post">
+                    <div class="form-group">
+                        <label for="nome-responsavel">Nome do Responsável *</label>
+                        <input type="text" id="nome-responsavel" name="nome-responsavel" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">E-mail *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="telefone">Telefone *</label>
+                        <input type="tel" id="telefone" name="telefone" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="nome-aluno">Nome do Aluno *</label>
+                        <input type="text" id="nome-aluno" name="nome-aluno" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="idade">Idade do Aluno *</label>
+                        <select id="idade" name="idade" required>
+                            <option value="">Selecione...</option>
+                            <option value="3">3 anos</option>
+                            <option value="4">4 anos</option>
+                            <option value="5">5 anos</option>
+                            <option value="6">6 anos</option>
+                            <option value="7">7 anos</option>
+                            <option value="8">8 anos</option>
+                            <option value="9">9 anos</option>
+                            <option value="10">10 anos</option>
+                            <option value="11">11 anos</option>
+                            <option value="12">12 anos</option>
+                            <option value="13">13 anos</option>
+                            <option value="14">14 anos</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="curso">Curso de Interesse *</label>
+                        <select id="curso" name="curso" required>
+                            <option value="">Selecione...</option>
+                            <option value="ingles">Inglês</option>
+                            <option value="espanhol">Espanhol</option>
+                            <option value="libras">Libras</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="mensagem">Mensagem (opcional)</label>
+                        <textarea id="mensagem" name="mensagem" rows="4"></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary btn-compact">Enviar Matrícula</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Acesso do Aluno -->
+    <section id="acesso" class="acesso">
+        <div class="container">
+            <h2 class="section-title">Acesso do Aluno</h2>
+            <p class="section-subtitle">Já é aluno? Acesse a plataforma aqui</p>
+            
+            <div class="acesso-form">
+                <form action="#" method="post">
+                    <div class="form-group">
+                        <label for="usuario">Usuário ou E-mail</label>
+                        <input type="text" id="usuario" name="usuario" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="senha">Senha</label>
+                        <input type="password" id="senha" name="senha" required>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary btn-compact">Entrar</button>
+                    
+                    <div class="acesso-links">
+                        <a href="#">Esqueci minha senha</a>
+                        <a href="#matricula">Ainda não sou aluno</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato" class="contato">
+        <div class="container">
+            <h2 class="section-title">Entre em Contato</h2>
+            
+            <div class="contato-grid">
+                <div class="contato-info">
+                    <h3>Fale Conosco</h3>
+                    <p>Estamos aqui para tirar suas dúvidas e ajudar você a escolher o melhor curso para seu filho.</p>
+                    
+                    <div class="contato-item">
+                        <strong>📧 E-mail:</strong>
+                        <p>contato@cultivaedu.com.br</p>
+                    </div>
+                    
+                    <div class="contato-item">
+                        <strong>📱 WhatsApp:</strong>
+                        <p>(11) 99999-9999</p>
+                    </div>
+                    
+                    <div class="contato-item">
+                        <strong>⏰ Horário de Atendimento:</strong>
+                        <p>Segunda a Sexta: 8h às 18h<br>Sábados: 9h às 13h</p>
+                    </div>
+                </div>
+                
+                <div class="contato-form">
+                    <form action="#" method="post">
+                        <div class="form-group">
+                            <label for="contato-nome">Nome *</label>
+                            <input type="text" id="contato-nome" name="contato-nome" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="contato-email">E-mail *</label>
+                            <input type="email" id="contato-email" name="contato-email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="contato-assunto">Assunto *</label>
+                            <input type="text" id="contato-assunto" name="contato-assunto" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="contato-mensagem">Mensagem *</label>
+                            <textarea id="contato-mensagem" name="contato-mensagem" rows="5" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-compact">Enviar Mensagem</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mapa do Site -->
+    <section id="mapa" class="mapa-site">
+        <div class="container">
+            <h2 class="section-title">Mapa do Site</h2>
+            
+            <div class="mapa-grid">
+                <div class="mapa-coluna">
+                    <h3>Cursos</h3>
+                    <ul>
+                        <li><a href="#cursos">Inglês</a></li>
+                        <li><a href="#cursos">Espanhol</a></li>
+                        <li><a href="#cursos">Libras</a></li>
+                    </ul>
+                </div>
+                
+                <div class="mapa-coluna">
+                    <h3>Sobre</h3>
+                    <ul>
+                        <li><a href="#sobre">Sobre Nós</a></li>
+                        <li><a href="#sobre">Metodologia</a></li>
+                    </ul>
+                </div>
+                
+                <div class="mapa-coluna">
+                    <h3>Níveis</h3>
+                    <ul>
+                        <li><a href="#niveis">Sementinha (3-6 anos)</a></li>
+                        <li><a href="#niveis">Broto (7-10 anos)</a></li>
+                        <li><a href="#niveis">Florescer (11-14 anos)</a></li>
+                        <li><a href="#niveis">Prova de Nivelamento</a></li>
+                    </ul>
+                </div>
+                
+                <div class="mapa-coluna">
+                    <h3>Informações</h3>
+                    <ul>
+                        <li><a href="#acesso">Acesso do Aluno</a></li>
+                        <li><a href="#matricula">Matrícula</a></li>
+                        <li><a href="#contato">Contato</a></li>
+                        <li><a href="#faq">Perguntas Frequentes</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>🌱 CultivaEdu</h3>
+                    <p>Cultivando o futuro através dos idiomas</p>
+                </div>
+                
+                <div class="footer-links">
+                    <a href="#home">Início</a>
+                    <a href="#cursos">Cursos</a>
+                    <a href="#sobre">Sobre Nós</a>
+                    <a href="#contato">Contato</a>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 CultivaEdu - Todos os direitos reservados</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
+
